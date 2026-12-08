@@ -1,9 +1,8 @@
 # Hi, I'm Abdul Khalek 👋
 
-### Full Stack Developer | Python, Django, React & Flutter
+**Full Stack Developer | Python, Django, React & Flutter**
 
-**From Teaching Mathematics & Physics to Building Full Stack Applications**
-
+Building modern web applications, REST APIs, mobile apps, and automation solutions. Passionate about problem-solving, clean code, and continuous learning.
 📍 Bangladesh
 
 ---
